@@ -1,0 +1,1 @@
+import pickle  echo with open('embeddings/face_embeddings.pkl', 'rb') as f:  echo     data = pickle.load(f)  echo print('Users:', list(data['mean_embeddings'].keys()))  echo print('Total:', len(data['mean_embeddings']))  echo print('Threshold:', data['threshold'])   python check_pkl.py
