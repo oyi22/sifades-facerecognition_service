@@ -20,7 +20,6 @@ app.add_middleware(
 async def startup_event():
     print("SERVER FACE RECOGNITION RUNNING")
 
-app.include_router(health.router)
 app.include_router(liveness.router)
 app.include_router(recognition.router)
 app.include_router(enrollment.router)

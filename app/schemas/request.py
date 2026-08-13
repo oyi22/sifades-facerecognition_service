@@ -1,9 +1,10 @@
 from pydantic import BaseModel
-from typing import List, Optional
+from typing import List
 
 class LivenessCheckRequest(BaseModel):
     image_base64: str
-    challenge : str
+    challenge: str
+    user_id: int
 
 class IdentifyRequest(BaseModel):
     image_base64: str
